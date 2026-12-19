@@ -1,0 +1,17 @@
+Name:          Aeko Abadi
+Reg. number:   VU-BCD-2607-1232-DAY
+Role:          Coder
+
+
+What I produced:
+  - The C program src/cw1_g24.c for Case 34, Version D
+  - The three extensions: receipt number, rate lines, number check
+  - The test screenshots tests/row0.png to row9.png and row2_Aeko.png
+
+
+
+My main commits with their short commit IDS
+  
+b2188ff Add Version D tent and chair hire program
+  19e94a9 Add test screenshots for rows 0 to 9
+  9b6b2cf Add receipt number, rate lines and number check
